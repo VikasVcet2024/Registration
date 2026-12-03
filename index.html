@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>Student Registration</h1>
+
+    <form id="regForm" action="process.php" method="POST" novalidate>
+      <label for="name">Full name</label>
+      <input type="text" id="name" name="name">
+      <div class="err"></div>
+      <label for="usn">USN</label>
+      <input type="tel" id="usn" name="usn">
+      <div class="err"></div>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+      <div class="err"></div>
+
+      <label for="phone">Mobile (10 digits)</label>
+      <input type="tel" id="phone" name="phone">
+      <div class="err"></div>
+
+      <label for="dob">Date of birth</label>
+      <input type="date" id="dob" name="dob">
+      <div class="err"></div>
+
+      <label>Gender</label>
+      <label style="font-weight:normal"><input type="radio" name="gender" value="Male"> Male</label>
+      <label style="font-weight:normal"><input type="radio" name="gender" value="Female"> Female</label>
+      <div class="err"></div>
+
+      <label for="course">Course</label>
+      <select id="course" name="course">
+        <option value="">-- Select --</option>
+        <option>B.Tech</option>
+        <option>BCA</option>
+        <option>MCA</option>
+        <option>MBA</option>
+      </select>
+      <div class="err"></div>
+
+      <label>Interests</label>
+      <label style="font-weight:normal"><input type="checkbox" name="interests[]" value="Web"> CSE</label>
+      <label style="font-weight:normal"><input type="checkbox" name="interests[]" value="AI"> AI</label>
+      <label style="font-weight:normal"><input type="checkbox" name="interests[]" value="Data"> CD</label>
+
+      <label for="address">Address</label>
+      <textarea id="address" name="address" rows="3"></textarea>
+      <div class="err"></div>
+
+      <button type="submit" class="btn">Register</button>
+    </form>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
